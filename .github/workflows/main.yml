@@ -1,0 +1,22 @@
+{
+    "profilev5": {
+        "connection_mode": "3",
+        "custom_payload": "GET /  HTTP/1.1[crlf]Host: screenclass.com[crlf]Connection: Keep-Alive[crlf][crlf]PATCH / HTTP/1.1[crlf]Host: [host][crlf]Upgrade:websocket[crlf][crlf][split]HTTP/enhanced 200 Ok[crlf]",
+        "custom_sni": "google.com",
+        "custom_host": "m.tiktok.com",
+        "server_port": 443,
+        "custom_resolver": "1.1.1.1",
+        "use_realm_host": false,
+        "preserve_sni": true,
+        "use_tcp_payload": false,
+        "realm_host": "site1.blogstar.net",
+        "override_primary_host": false,
+        "primary_host": "204.48.30.222",
+        "dns_primary_host": "ns.hat53.com",
+        "primary_node": "xx",
+        "base_tunnel": 0,
+        "isv5": true
+    },
+    "descriptionv5": ":\"BY DONTRAGGER\",",
+    "protextras": {}
+}
